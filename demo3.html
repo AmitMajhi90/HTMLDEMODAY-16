@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile Card</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #555;
+    }
+
+    .card {
+      width: 300px;
+      background-color: #fff;
+      border: 1px solid red;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      margin: 10px;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .avatar {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #007BFF;
+      margin: 0 auto 15px auto;
+      display: block;
+    }
+
+    .card h2 {
+      text-align: center;
+      margin: 10px 0;
+      color: #333;
+    }
+
+    .card p {
+      text-align: center;
+      color: #555;
+      margin: 0 0 10px;
+    }
+
+    .card .btn {
+      display: block;
+      width: 100%;
+      padding: 10px;
+      text-align: center;
+      background-color: #007BFF;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+
+    .card .btn:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <img src="photo1.jpg" alt="Profile Photo" class="avatar">
+    <h2>Amit Majhi</h2>
+    <p>Web Developer</p>
+    <p>Passionate about creating beautiful and functional user experiences.</p>
+    <a href="#" class="btn">Follow</a>
+  </div>
+
+</body>
+</html>
